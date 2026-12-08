@@ -1,2 +1,0 @@
-# SPC
-2610990170_AadharGupta
