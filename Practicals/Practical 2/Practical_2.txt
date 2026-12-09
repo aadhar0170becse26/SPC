@@ -1,0 +1,16 @@
+Experiment No. 2.
+Aim: Write a simple C program to print "Hello, C!" on the screen. Include comments, experiment with main() function and basic syntax. Compile and run the program.
+Concept Used:
+Basic C syntax, single-line (//) and multi-line (/* ... */) comments, standard input/output header file (<stdio.h>), main() entry-point function, printf() statement, and return status.
+Program:
+/*
+ * Program: Print "Hello, C!" on the screen
+ * Demonstrates basic C syntax, comments, and main() function
+ */
+#include <stdio.h>
+
+int main() {
+    // Printing message to standard output
+    printf("Hello, C!\n");
+    return 0; // Indicates successful program termination
+}
